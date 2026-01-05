@@ -1,4 +1,5 @@
 # Penetration-testing-simulation-using-Hydra-for-bruteforce-attack
+
 Pen testing simulating a brute force attack of metasploitable Virtual machine using Hydra 
 
 Command showing IP address of metasploitable Virtual machine
@@ -8,6 +9,10 @@ Command showing IP address of metasploitable Virtual machine
 What is Hydra
 
 <img width="341" height="268" alt="What is Hydra" src="https://github.com/user-attachments/assets/7831d277-428d-4619-81fd-7c5490837e90" />
+
+List of Passwords used to bruteforce the virtual enpoint device
+
+<img width="700" height="352" alt="Password list used for bruteforce attack" src="https://github.com/user-attachments/assets/23c6409a-cb8f-433c-a712-424a6dc6c0d8" />
 
 Run hydra command to bruteforce attack username of the website
 
